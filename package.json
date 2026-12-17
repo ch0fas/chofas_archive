@@ -1,0 +1,20 @@
+{
+  "name": "blogkit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node build.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.2",
+    "marked-footnote": "^1.4.0"
+  }
+}

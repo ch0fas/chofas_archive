@@ -1,0 +1,51 @@
+/* Styles for generated posts, on top of style.css and article.css */
+.subtitle { opacity: .7; }
+.subtitle:empty { display: none; }
+
+.main_content {
+    font-family: var(--main-font);
+    font-size: 2em;
+    padding: 0 6vw;
+    overflow-wrap: break-word;
+}
+.main_content p { text-align: justify; }
+.main_content h2.article_header_1 { font-size: 1.5em; }
+.main_content img { max-width: 100%; height: auto; }
+.main_content iframe { max-width: 100%; }
+.main_content pre { overflow-x: auto; font-size: .7em; }
+
+/* Markdown quotes (>) look like your .quote blocks */
+.main_content blockquote {
+    background-color: var(--quote-bg-color);
+    text-align: center;
+    margin: 1em 10%;
+    padding: .1em 1em;
+}
+.main_content blockquote p { text-align: center; }
+
+/* Image captions */
+figure { margin: 1em 0; text-align: center; }
+figure img { width: 70%; }
+figcaption { margin-top: .5rem; font-size: .8em; color: #666; }
+
+/* Footnotes: at the bottom by default, in the right margin on wide screens */
+.sidenote { display: none; }
+
+@media screen and (width >= 70rem) {
+    .sidenote {
+        display: block;
+        float: right;
+        clear: right;
+        width: 16vw;
+        margin-right: -24vw;
+        margin-bottom: 1rem;
+        font-size: 1.1rem;
+        line-height: 1.4;
+        text-align: left;
+    }
+    .footnotes { display: none; }
+}
+
+@media screen and (width <= 720px) {
+    .main_content { font-size: 1.4em; }
+}

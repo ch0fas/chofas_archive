@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="{{htmlLang}}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{description}}">
+    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="/styles/article.css">
+    <link rel="stylesheet" href="/styles/blog.css">
+    <title>{{title}}</title>
+</head>
+<body>
+    <div class="article_nav_bar">
+        <a href="{{indexUrl}}">{{back}}</a>
+        {{translation}}
+    </div>
+    <h1 class="jumbo_title">{{title}}</h1>
+    <p class="byline subtitle">{{subtitle}}</p>
+    <p class="byline">
+        {{by}} Sofía Maldonado<br><br>
+        {{date}}
+    </p>
+    {{toc}}
+    <div class="main_content">
+        {{content}}
+    </div>
+</body>
+</html>
